@@ -1,0 +1,14 @@
+[build]
+  command = "npm run build"
+  publish = "dist"
+
+# This handles the SPA routing so that refreshing the page doesn't give a 404
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
+
+# If you decide to use Netlify Functions for the backend, 
+# they would be configured here.
+#[functions]
+#  directory = "netlify/functions"

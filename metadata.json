@@ -1,0 +1,7 @@
+{
+  "name": "SureBetKE TMA",
+  "description": "The official Telegram Mini App for SureBetKE. Live football arbitrage dashboard for East African bettors.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
